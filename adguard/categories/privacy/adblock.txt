@@ -157,6 +157,7 @@
 ||71-177.net.jumia.ma^
 ||71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr^
 ||757d.pandasuite.io^
+||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||76ef.pandasuite.io^
 ||7701534.emails.tntdrama.com^
 ||771fnypadw0j.pt.themoneytizer.com^
@@ -4918,7 +4919,6 @@
 ||adstk.io^
 ||adstore.response.gcp.eastus.trafficmanager.net^
 ||adsyndication.msn.com^
-||adsyndication.msn.com.nsatc.net^
 ||adtarget.barcainnovationhub.com^
 ||adtarget.fcbarcelona.cat^
 ||adtarget.fcbarcelona.co.it^
@@ -9020,7 +9020,6 @@
 ||c319tpiw462o.segops.madisonspecs.com^
 ||c3metrics.medifast1.com^
 ||c3mini.pandora.xiaomi.com^
-||c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net^
 ||c4c9.pandasuite.io^
 ||c4cm.actonservice.com^
 ||c4contexture.actonservice.com^
@@ -9781,6 +9780,7 @@
 ||cloudconf-app-la.heytapmobile.com^
 ||cloudconf-app-lb.heytapmobile.com^
 ||cloudconf-app-lk.heytapmobile.com^
+||cloudconf-app-lu.heytapmobile.com^
 ||cloudconf-app-ly.heytapmobile.com^
 ||cloudconf-app-ma.heytapmobile.com^
 ||cloudconf-app-md.heytapmobile.com^
@@ -10264,7 +10264,6 @@
 ||confiant-integrations.net^
 ||confiant.msn.com^
 ||confidencetalks.com^
-||config.fp.measure.office.com.homeonair.net^
 ||configchain.com^
 ||configcontrol.com^
 ||configure.adlermode.com^
@@ -12234,7 +12233,6 @@
 ||dhfs-ph.heytapimage.com^
 ||dhfs-th.oppomobile.com^
 ||dhfs-vn.oppomobile.com^
-||dhfsf.oppomobile.com^
 ||dhkyrl.discountmags.com^
 ||dhmdja.trueprotein.com.au^
 ||dhplma.pontofrio.com.br^
@@ -13231,8 +13229,6 @@
 ||economicadvantage.midamerican.com^
 ||economies.adp.ca^
 ||economysoil.com^
-||ecs.nel.measure.office.net.edf.fr^
-||ecs.nel.measure.office.net.grt.edf.fr^
 ||ecs.nel.measure.office.net.homeonair.net^
 ||ecu.hagerty.com^
 ||ecvmbusiness.mtn.co.za^
@@ -14591,7 +14587,6 @@
 ||exitachieve.myre.io^
 ||exitblocked.com^
 ||exmeqy.smartbuyglasses.de^
-||exo.nel.measure.office.net.homeonair.net^
 ||exp.notion.so^
 ||expansioneggnog.com^
 ||experianmatch.info^
@@ -18219,6 +18214,7 @@
 ||in-apport-stsdk.vivoglobal.com^
 ||in-apppnrt-stsdk.vivoglobal.com^
 ||in-appprt-stsdk.vivoglobal.com^
+||in-asimov-leafs-events-data.trafficmanager.net^
 ||in-business.vodafone.com^
 ||in-cfg-stsdk.vivoglobal.com^
 ||in-cota.vivoglobal.com^
@@ -18244,6 +18240,8 @@
 ||in-prt-stsdk.vivoglobal.com^
 ||in-rdx2-lgtvsdp-com.aws-prd.net^
 ||in-rt-stsdk.vivoglobal.com^
+||in-st-exappupgrade.vivoglobal.com^
+||in-stsdk.vivoglobal.com^
 ||in-third-appstore.vivoglobal.com^
 ||in-timesync.vivoglobal.com^
 ||in-vcode-api.vivoglobal.com^
@@ -19721,7 +19719,6 @@
 ||jrzgcz.latinaoggi.eu^
 ||js.cdn.applicationinsights.io^
 ||js.monitor.azure.com^
-||js.monitor.azure.com.homeonair.net^
 ||js.verisoul.ai^
 ||js0.cdn.applicationinsights.io^
 ||js0.tst.applicationinsights.io^
@@ -21493,7 +21490,6 @@
 ||loansales.cbre.com^
 ||local-shares.ri.la^
 ||locateskill.com^
-||location-i18n.tiktok.com^
 ||location-i18n.tiktokv.com^
 ||location-ie.tiktokv.eu^
 ||location-microsoft-com.b-0005.b-msedge.net^
@@ -24010,6 +24006,7 @@
 ||mcs16-normal-us-ttp.capcutapi.us^
 ||mcs16-normal-useastred.tiktokw.eu^
 ||mcs16-normal-useastred.tiktokw.eu.edgesuite.net^
+||mcs16-normal-useastred.tiktokw.eu.homeonair.net^
 ||mcs16-normal-ycru.tiktok.com^
 ||mcw.actonservice.com^
 ||mczpco.darty.com^
@@ -26314,6 +26311,7 @@
 ||mon16-normal-useast8.tiktokv.us^
 ||mon16-normal-useast8.us.tiktokv.com^
 ||mon16-normal-useastred.tiktokv.eu^
+||mon16-normal-useastred.tiktokv.eu.homeonair.net^
 ||mon16-normal-zr-alisg.tiktokv.com^
 ||mon16-normal-zr-useast1a.tiktokv.com^
 ||mon16-normal-zr.tiktokv.com^
@@ -28537,9 +28535,11 @@
 ||pgs.farmprogress.com^
 ||pgt1.voyage-prive.es^
 ||pgtbr1-excel-telemetry-vip.officeapps.live.com^
+||pgtbr1-powerpoint-telemetry-vip.officeapps.live.com^
 ||pgtbr2-excel-telemetry-vip.officeapps.live.com^
 ||pgtbr2-word-telemetry-vip.officeapps.live.com^
 ||pgtca1-excel-telemetry-vip.officeapps.live.com^
+||pgtca1-word-telemetry-vip.officeapps.live.com^
 ||pgteu1-excel-telemetry-vip.officeapps.live.com^
 ||pgteu1-powerpoint-telemetry-vip.officeapps.live.com^
 ||pgteu1-word-telemetry-vip.officeapps.live.com^
@@ -30531,6 +30531,7 @@
 ||rtlog16-platform-useast5.us.tiktokv.com^
 ||rtlog16-tmp-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-alisg.tiktokv.com^
+||rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||rtlog17-normal-useast1a.tiktokv.com^
 ||rtlog17-normal-useast2a.tiktokv.com^
 ||rtlog17-normal.tiktokv.com^
@@ -30624,7 +30625,6 @@
 ||ru-rdx2-lgtvsdp-com.aws-prd.net^
 ||ru-register.xmpush.global.xiaomi.com^
 ||ru-romsp-unifyconfig.vivoglobal.com^
-||ru-rt-stsdk.vivoglobal.com^
 ||ru-ru.siemensplmevents.com^
 ||ru-st-exappupgrade.vivoglobal.com^
 ||ru-st-sl.vivoglobal.com^
@@ -39012,6 +39012,7 @@
 ||szrpr.raen.com^
 ||sztpmc.branshes.com^
 ||t-pan.triodos.com^
+||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallback.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^
@@ -43869,8 +43870,6 @@
 ||upgrade.pandora.xiaomi.com^
 ||upgradeyoga.com^
 ||upload.euleriancdn.net^
-||upload.fp.measure.office.com.homeonair.net^
-||upload2.fp.measure.office.com.homeonair.net^
 ||uppbrl.thomassabo.com^
 ||uppitytime.com^
 ||upqmpu.leasingtime.de^
@@ -43939,7 +43938,6 @@
 ||us-go.experian.com^
 ||us-info-lgsmartad-com.aws-prd.net^
 ||us-marketing.roxtec.com^
-||us-mesh-events-data-leafs.trafficmanager.net^
 ||us-now.experian.com^
 ||us-rdx2-lgtvsdp-com.aws-prd.net^
 ||us.appbackupapi.micloud.xiaomi.net.iberostar.com^
@@ -44740,6 +44738,9 @@
 ||vmjdpk.repairclinic.com^
 ||vmsspl.tenamall.co.kr^
 ||vmsxzx.buienradar.nl^
+||vmweb-sg.byteoversea.com^
+||vmweb-sg.byteoversea.com.edgekey.net^
+||vmweb-va.byteoversea.com^
 ||vmwody.seibu-k.co.jp^
 ||vmzqqmlpwwmazjnio.com^
 ||vn-ad-lgsmartad-com.aws-prd.net^
