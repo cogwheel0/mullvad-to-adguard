@@ -82,8 +82,9 @@ jobs:
               # hosts format
               /^(0\.0\.0\.0|127\.0\.0\.1|::1|::)\s+[A-Za-z0-9_.-]+/ { print $2; next }
 
-              # bare domain with at least one dot
-              /^[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}$/ { print $0; next }
+              # bare domain (incl. punycode TLDs like .xn--p1ai) or bare IPv4
+              /^[A-Za-z0-9][A-Za-z0-9.-]*\.([A-Za-z]{2,}|xn--[A-Za-z0-9-]+)$/ { print $0; next }
+              /^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$/ { print $0; next }
             '
           }
 
@@ -95,7 +96,8 @@ jobs:
             normalize_stream < "$f" |
               awk '{
                 d=tolower($0); gsub(/^\.|\.$/, "", d);
-                if (d ~ /^[a-z0-9][a-z0-9.-]*\.[a-z]{2,}$/) print d
+                if (d ~ /\.rpz\.ip$/) next   # RPZ IP-trigger records, not domains
+                if (d ~ /^[a-z0-9][a-z0-9.-]*\.([a-z]{2,}|xn--[a-z0-9-]+)$/ || d ~ /^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$/) print d
               }' >> "tmp_out/$cat/domains.raw"
             echo "Bucketed $(basename "$f") -> $cat"
           done
