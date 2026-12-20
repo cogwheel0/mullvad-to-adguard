@@ -4422,7 +4422,6 @@
 ||active-email.branch.rocks^
 ||active.sangfor.com^
 ||activity-flow.vtex.com^
-||activity.browser.intl.miui.com^
 ||activity.fiverr.com^
 ||activity.hybrid.xiaomi.com^
 ||activity.newlook.com^
@@ -4892,6 +4891,7 @@
 ||ads.tiktok.tv^
 ||ads.tiktokw.eu^
 ||ads.tiktokw.eu.ttdns3.com^
+||ads.trafficmanager.net^
 ||ads.tvp.pl^
 ||ads.us.tiktok.com^
 ||ads1.msn.com^
@@ -5678,7 +5678,6 @@
 ||analytics.fatmedia.io^
 ||analytics.favcy.com^
 ||analytics.ferguson.com^
-||analytics.ff.avast.sec.miui.com^
 ||analytics.fibwatch.com^
 ||analytics.firespring.com^
 ||analytics.firstbankcardcenter.com^
@@ -6267,13 +6266,11 @@
 ||api-visitor-analytics.intercom.com^
 ||api-websystems.landing.ni.com^
 ||api.accelerator.intl.miui.com^
-||api.account.preview.n.xiaomi.net^
 ||api.ads.xiaomi.com^
 ||api.apiok.net.iberostar.com^
 ||api.aurogon.intl.miui.com^
 ||api.autopilothq.com^
 ||api.bbs.miui.com^
-||api.browser.intl.miui.com^
 ||api.brs.intl.miui.com^
 ||api.bunzlaucastle.com^
 ||api.calendar.intl.miui.com^
@@ -6316,7 +6313,6 @@
 ||apisnd.heytapmobi.com^
 ||apitiny.net^
 ||apiwmda.58.com.cn^
-||apkrep.ff.avast.sec.miui.com^
 ||apllogistics.actonservice.com^
 ||aplobv.xexymix.com^
 ||aplus.alibaba.com^
@@ -7588,7 +7584,6 @@
 ||au-partners.ingrammicro.com^
 ||au-pnrt-stsdk.vivoglobal.com^
 ||au-rdx2-lgtvsdp-com.aws-prd.net^
-||au.ff.avast.sec.miui.com^
 ||au.interface.com^
 ||au.mywd.com^
 ||au.tv.global.mi.com^
@@ -7621,7 +7616,6 @@
 ||auth.api.gitv.tv^
 ||auth.be.sec.miui.com^
 ||auth.carte-gr.total.fr^
-||auth.ff.avast.sec.miui.com^
 ||authbe.sec.intl.miui.com^
 ||authentic3d.actonservice.com^
 ||authsmtp.happ.social^
@@ -8814,7 +8808,6 @@
 ||bugdsm.buffalo-boots.com^
 ||bugjyl.jkattire.co.uk^
 ||bugpizza.com^
-||bugreport.pt.xiaomi.com^
 ||bugreport.xiaomi.net^
 ||bugs.firebat.prime-video.amazon.dev^
 ||bugsnag.shopbop.amazon.dev^
@@ -10433,7 +10426,6 @@
 ||consent.clientemais.paodeacucar.com^
 ||consent.online.paodeacucar.com^
 ||console-telemetry.oci.oraclecloud.com^
-||console.admin.xmpush.xiaomi.com^
 ||console.uxlens.com^
 ||constructioncans.com^
 ||consulting.guidehouse.com^
@@ -12159,7 +12151,6 @@
 ||dev.me.thequad.com^
 ||dev.smartrbuyer.com^
 ||dev.sswt.co^
-||dev.staging.api.developer.n.xiaomi.com^
 ||devacton.simpleviewinc.com^
 ||development.me.thequad.com^
 ||device-metrics-us-2.amazon.com^
@@ -12868,7 +12859,6 @@
 ||duvkog4eyegl0.cloudfront.net^
 ||dv.chemie.de^
 ||dv59b.montecarlomeeting.com^
-||dvb.pandora.xiaomi.com^
 ||dvb.pre.pandora.xiaomi.com^
 ||dvczvm.cyfrowe.pl^
 ||dvhcob.jtrip.co.jp^
@@ -13207,7 +13197,6 @@
 ||economicadvantage.midamerican.com^
 ||economies.adp.ca^
 ||economysoil.com^
-||ecs.nel.measure.office.net.homeonair.net^
 ||ecu.hagerty.com^
 ||ecvmbusiness.mtn.co.za^
 ||ed-sys.net^
@@ -14540,7 +14529,6 @@
 ||exbujk.glamood.com^
 ||excel-telemetry.officeapps.live.com^
 ||excel-telemetry.wac.trafficmanager.net^
-||excelonline.nel.measure.office.net.homeonair.net^
 ||exchange.carte-gr.total.fr^
 ||exchange.happ.social^
 ||excitingdates.com^
@@ -14630,17 +14618,10 @@
 ||extramonies.com^
 ||extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com^
 ||extranet.ap-south-1.miui-l7-feedback.y5qvxdjy6g.elb.xiaomi.com^
-||extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com^
 ||extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com^
-||extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com^
 ||extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com^
-||extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com^
-||extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com^
-||extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com^
-||extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com^
-||extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com^
 ||exuberantedge.com^
 ||exwvpm.misumi-ec.com^
 ||exxwhi.jmty.jp^
@@ -17464,7 +17445,6 @@
 ||ideas.nanawall.com^
 ||identification.hotmart.com^
 ||identity.browserapps.amazon.de^
-||identity.nel.measure.office.net.intern.schreinereistumpf.de^
 ||identitypxl.app^
 ||idg1.idgarages.com^
 ||idgptg.esm-computer.de^
@@ -19187,7 +19167,6 @@
 ||interworks.cloud.actonservice.com^
 ||intg.snapchat.com^
 ||intl.up.w.xk.miui.com^
-||intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com^
 ||intricateberry.com^
 ||introjava.com^
 ||intuitvisitorid.api.intuit.com^
@@ -19265,7 +19244,6 @@
 ||iot.informaengage.com^
 ||iotapool.com^
 ||ioxqdp.leatherology.com^
-||ip-info.ff.avast.sec.miui.com^
 ||ip.chipestimate.com^
 ||ip.cliphunter.com^
 ||ip.lovely-app.com^
@@ -19875,6 +19853,7 @@
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
 ||kg-legacy-analytics.servicebus.windows.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kgbokc.masrefacciones.mx^
 ||kgmmfk.galcomi.jp^
 ||kgqxzw.blue-tomato.com^
@@ -21468,6 +21447,7 @@
 ||loansales.cbre.com^
 ||local-shares.ri.la^
 ||locateskill.com^
+||location-i18n.tiktok.com^
 ||location-i18n.tiktokv.com^
 ||location-ie.tiktokv.eu^
 ||location-microsoft-com.b-0005.b-msedge.net^
@@ -21550,7 +21530,6 @@
 ||log-sg.capcutapi.com.edgesuite.net^
 ||log-sg.capcutapi.com.ttdns2.com^
 ||log-snssdk.tiktokv-us.com^
-||log-tiktok.byteoversea.net^
 ||log-upload-os.hoyolab.com^
 ||log-upload-os.hoyoverse.com^
 ||log-v2-boot.capcutapi.com^
@@ -21607,7 +21586,6 @@
 ||log.pinterest.com^
 ||log.pipeline.datarize.io^
 ||log.popin.cc^
-||log.pt.xiaomi.com^
 ||log.quora.com^
 ||log.qvb.qcloud.com^
 ||log.rabobank.nl^
@@ -21675,6 +21653,7 @@
 ||log19-applog-useast2a.tiktokv.com^
 ||log19-applog-useast5.us.tiktokv.com^
 ||log19-normal-alisg.tiktokv.com^
+||log19-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||log19-normal-no1a.tiktokv.eu^
 ||log19-normal-useast1a.tiktokv.com^
 ||log19-normal-useast2a.tiktokv.com^
@@ -21696,10 +21675,6 @@
 ||log22-normal-zr.tiktokv.com^
 ||log22-normal.capcutapi.com^
 ||log22-normal.tiktokv.com^
-||log3-normal-c-alisg.tiktokv.com^
-||log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com^
-||log3-normal-c-useast1a.tiktokv.com^
-||log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com^
 ||log31-normal-alisg.tiktokv.com^
 ||log31-normal-no1a.tiktokv.eu^
 ||log31-normal-sg.capcutapi.com^
@@ -21781,7 +21756,6 @@
 ||logs.hotstar.com^
 ||logs.kaya.delfi.ee^
 ||logs.mezmo.com^
-||logs.n.xiaomi.com^
 ||logs.naukri.com^
 ||logs.netflix.com^
 ||logs.openbank.com^
@@ -22184,7 +22158,6 @@
 ||m1.stadiumgoods.com^
 ||m2.washmen.com^
 ||m2t.actonservice.com^
-||m365cdn.nel.measure.office.net.homeonair.net^
 ||m3ds.subarumetropolitain.com^
 ||m3uef4b38brmbntdzx.franchiseplus.nl^
 ||m4zoxtrcea1k.controlconceptsusa.com^
@@ -23952,7 +23925,6 @@
 ||mcs-sg.tiktok.com.ttdns2.com^
 ||mcs-sg.tiktokv.com^
 ||mcs-sg.tiktokv.com.edgekey.net^
-||mcs-tiktok.byteoversea.net^
 ||mcs-ttp2.tiktokv.us^
 ||mcs-ttp2.tiktokv.us.edgesuite.net^
 ||mcs-ttp2.us.tiktok.com^
@@ -23969,7 +23941,6 @@
 ||mcs-va.tiktokv.com.ttdns2.com^
 ||mcs.capcutapi.us^
 ||mcs.snssdk.com^
-||mcs.tiktok-row.net^
 ||mcs.tiktokv.us^
 ||mcs.tiktokv.us.edgesuite.net^
 ||mcs.tiktokw.us^
@@ -23984,7 +23955,6 @@
 ||mcs16-normal-us-ttp.capcutapi.us^
 ||mcs16-normal-useastred.tiktokw.eu^
 ||mcs16-normal-useastred.tiktokw.eu.edgesuite.net^
-||mcs16-normal-useastred.tiktokw.eu.homeonair.net^
 ||mcs16-normal-ycru.tiktok.com^
 ||mcw.actonservice.com^
 ||mczpco.darty.com^
@@ -24237,6 +24207,8 @@
 ||measure.office.com.akamaized.net^
 ||measure.office.net^
 ||measure.office.net.edgesuite.net^
+||measure.office.net.homeonair.net^
+||measure.office.net.intern.schreinereistumpf.de^
 ||measure.refinery89.com^
 ||measureadv.com^
 ||meat.midanmarketing.com^
@@ -25976,7 +25948,6 @@
 ||mibi.stat.pt.xiaomi.com^
 ||mibi.xiaomi.com^
 ||michiganrobotflower.com^
-||micloudevents.preview.n.xiaomi.com^
 ||micro.workplaceinvesting.fidelity.com^
 ||microfocus.qm-g.com^
 ||microlearning.att.com^
@@ -25993,7 +25964,6 @@
 ||migc.g.mi.com^
 ||mightyspiders.com^
 ||mikelperaia.openapp.link^
-||milink.pandora.xiaomi.com^
 ||mill-all.actonservice.com^
 ||millhouses.com^
 ||millswell.com^
@@ -26229,8 +26199,6 @@
 ||mon-boot.tiktokv.com^
 ||mon-boot.tiktokv.com.edgekey.net^
 ||mon-csj-maliva-ios.byteoversea.com^
-||mon-ee.capcutapi.com^
-||mon-ee.capcutapi.com.ttdns2.com^
 ||mon-hl.snssdk.com^
 ||mon-i18n.tiktokv.com^
 ||mon-phx.tiktokv.com^
@@ -26257,7 +26225,6 @@
 ||mon.capcutapi.us.edgesuite.net^
 ||mon.domdog.io^
 ||mon.ingservices.nl^
-||mon.n.xiaomi.com^
 ||mon.snssdk.com^
 ||mon.tiktokv.com^
 ||mon.tiktokv.eu^
@@ -26273,7 +26240,6 @@
 ||mon15-normal-useast1a.tiktokv.com^
 ||mon15-normal.tiktokv.com^
 ||mon16-normal-alisg.tiktokv.com^
-||mon16-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||mon16-normal-c-useast1a.tiktokv.com^
 ||mon16-normal-c-useast2a.tiktokv.com^
 ||mon16-normal-ie.tiktokv.eu^
@@ -26289,7 +26255,6 @@
 ||mon16-normal-useast8.tiktokv.us^
 ||mon16-normal-useast8.us.tiktokv.com^
 ||mon16-normal-useastred.tiktokv.eu^
-||mon16-normal-useastred.tiktokv.eu.homeonair.net^
 ||mon16-normal-zr-alisg.tiktokv.com^
 ||mon16-normal-zr-useast1a.tiktokv.com^
 ||mon16-normal-zr.tiktokv.com^
@@ -26337,14 +26302,12 @@
 ||monicaatron.com^
 ||monitor-api.blackcrow.ai^
 ||monitor-frontend-collector.a.bybit-aws.com^
-||monitor-stsdk.vivoglobal.com^
 ||monitor.agenedia.com^
 ||monitor.channel4.com^
 ||monitor.ebay.com^
 ||monitor.fraudblocker.com^
 ||monitor.music.qq.com^
 ||monitor.pt.ai.xiaomi.com^
-||monitor.scf.pt.xiaomi.com^
 ||monitoring.iraiser.eu^
 ||monkeyapes.com^
 ||monkeystyping.com^
@@ -26762,7 +26725,6 @@
 ||naturalpals.com^
 ||naturebeans.com^
 ||nauticalfox.com^
-||nav.sec.miui.com^
 ||navfja.answear.hu^
 ||navigation-timing.meinestadt.de^
 ||navigator-analytics.tweakwise.com^
@@ -27784,7 +27746,6 @@
 ||onem.marketing.onemarketinguxp.com^
 ||onemorebump.com^
 ||onenet.gakujutsu.com^
-||onenoteonline.nel.measure.office.net.homeonair.net^
 ||onesimpleweek.com^
 ||onesourcebackground.actonservice.com^
 ||onespecify.com^
@@ -27819,7 +27780,6 @@
 ||onlywoofs.com^
 ||onmlkjiion.carte-gr.total.fr^
 ||onoztg.ultimate-guitar.com^
-||onrt-stsdk.vivoglobal.com^
 ||onsitestats.bluecore.com^
 ||ontxgr.hofer-reisen.at^
 ||oo.ooshop.com^
@@ -27940,7 +27900,6 @@
 ||orlqtz.lampenwelt.ch^
 ||orpggb.esprit.at^
 ||orsmfg.notino.de^
-||ort-stsdk.vivoglobal.com^
 ||ortkrq.damyller.com.br^
 ||os-mon.snssdk.com^
 ||os.efax.es^
@@ -28343,7 +28302,6 @@
 ||partnerapp.kravein.com.au^
 ||partnerapp.urbanclap.com^
 ||partnerdev.extasy.com^
-||partnerfraudevents.trafficmanager.net^
 ||partnerhut.com^
 ||partnerlinks.io^
 ||partnermktg.symantec.com^
@@ -28970,14 +28928,12 @@
 ||pm.pmu.fr^
 ||pmazpg.legalzoom.com^
 ||pmi.flowplayer.com^
-||pmir.sec.miui.com^
 ||pmnbh.dedcool.com^
 ||pnaagn.haekplanter-heijnen.dk^
 ||pnekru6pxrum-a.akamaihd.net^
 ||pnhesw.jtb.co.jp^
 ||pnnpan.cv-library.co.uk^
 ||pnovfl.karaca.com^
-||pnrt-stsdk.vivoglobal.com^
 ||pntbrs.reflectwindow.com^
 ||pnvnpy.scullyandscully.com^
 ||pny.net.penny.de^
@@ -29211,7 +29167,6 @@
 ||prod-events.nykaa.com^
 ||prod-iwork-events.v.aaplimg.com^
 ||prod-news-notification-events.v.aaplimg.com^
-||prod.editor.ads.trafficmanager.net^
 ||prod.ew.srp.navigacloud.com^
 ||prod.fennec.atp.fox^
 ||prod.nitrosniffer.ottogroup.io^
@@ -29314,7 +29269,6 @@
 ||proxy.dzeio.com^
 ||proxy.sec.miui.com^
 ||proxy.trysavvy.com^
-||prt-stsdk.vivoglobal.com^
 ||prudential.distribution.team.prudential.co.uk^
 ||pruebascol.arin-innovation.com^
 ||prunas.openapp.link^
@@ -29728,7 +29682,6 @@
 ||r.rover.com^
 ||r.sax.sina.com.cn^
 ||r.sdiapi.net^
-||r.sg.sec.miui.com^
 ||r.skimresources.com^
 ||r.sportsie.com^
 ||r.upload.app^
@@ -30090,7 +30043,6 @@
 ||report.appmetrica.yandex.net.iberostar.com^
 ||report.diagnostic.networking.aws.dev^
 ||report.meituan.com^
-||report.n.xiaomi.com^
 ||report.senzia.cc^
 ||reportic.app^
 ||reporting-api.gannettinnovation.com^
@@ -31705,7 +31657,6 @@
 ||seb.sharpmarketing.eu^
 ||sebotr.rizeclinic.com^
 ||sec-analytics.panasonic.co.uk^
-||sec-cdn.static.intl.xiaomi.net^
 ||sec-cdn.static.xiaomi.net^
 ||sec.resource.xiaomi.net^
 ||sec.wolterskluwerfs.com^
@@ -32364,11 +32315,9 @@
 ||sense.cliexa.com^
 ||sentiment.icis.com^
 ||sentinelp.com^
-||sentry.be.xiaomi.com^
 ||sentry.music.163.com^
 ||sentry.pay.xiaomi.com^
 ||sentry.pt.xiaomi.com^
-||sentry.sec.miui.com^
 ||sentry.siepomaga.pl^
 ||sentrymagic.com^
 ||seo.tkc110.jp^
@@ -36498,7 +36447,6 @@
 ||splitexpenses.oworld.fr^
 ||spmaeu.gumtree.com.au^
 ||spmyma.moscowfresh.ru^
-||spo.nel.measure.office.net.homeonair.net^
 ||sponsored-ads-eu-south-2.amazon-adsystem.com^
 ||sponsored-ads-eu.amazon-adsystem.com^
 ||sponsored-ads-eu.amazon.ae^
@@ -36514,23 +36462,17 @@
 ||sponsored-ads-euc-1.amazon-adsystem.com^
 ||sponsored-ads-fe.amazon-adsystem.com^
 ||sponsored-ads-na.amazon-adsystem.com^
-||sponsored-ads.amazon.ae^
 ||sponsored-ads.amazon.ca^
 ||sponsored-ads.amazon.co.jp^
 ||sponsored-ads.amazon.co.uk^
-||sponsored-ads.amazon.co.za^
 ||sponsored-ads.amazon.com^
 ||sponsored-ads.amazon.com.au^
 ||sponsored-ads.amazon.com.br^
 ||sponsored-ads.amazon.com.mx^
-||sponsored-ads.amazon.com.tr^
-||sponsored-ads.amazon.de^
-||sponsored-ads.amazon.eg^
 ||sponsored-ads.amazon.es^
 ||sponsored-ads.amazon.fr^
 ||sponsored-ads.amazon.in^
 ||sponsored-ads.amazon.it^
-||sponsored-ads.amazon.sa^
 ||sponsored-ads.amazon.sg^
 ||spookyexchange.com^
 ||spookyskate.com^
@@ -37265,7 +37207,6 @@
 ||stagelink.lola.com^
 ||stagelink.supershare.com^
 ||stagelink.youareaceo.com^
-||staging-analyze.pt.xiaomi.com^
 ||staging-c.vcty.co^
 ||staging-go.getsquire.com^
 ||staging-link-ccontact.focuscura.com^
@@ -37273,14 +37214,11 @@
 ||staging-link.kol.store^
 ||staging-pt.ispot.tv^
 ||staging-refer.rooam.co^
-||staging.api.zhuti.n.xiaomi.com^
-||staging.appapi.n.xiaomi.com^
 ||staging.findeck.link^
 ||staging.link.findeck.de^
 ||staging.market.n.xiaomi.com^
 ||staging.narrateapp.com^
 ||staging.refer.wagr.us^
-||staging.stat.pt.xiaomi.com^
 ||stahhx.inversapub.com^
 ||stahl.actonservice.com^
 ||stakedances.com^
@@ -38561,7 +38499,6 @@
 ||stream-log.dditscdn.com^
 ||stream.corporatefinanceinstitute.com^
 ||stream.snssdk.com^
-||streamback.ff.avast.sec.miui.com^
 ||streams.cablecar.sph.com.sg^
 ||streamstats.prd.dlive.tv^
 ||streetsort.com^
@@ -39895,7 +39832,6 @@
 ||teamhodges.hodgesualumniandfriends.com^
 ||teammate.arclogics.com^
 ||teams-events-data.trafficmanager.net^
-||teams.nel.measure.office.net.homeonair.net^
 ||teamstatus.net^
 ||tearfulglass.com^
 ||tech.finalto.com^
@@ -40034,7 +39970,6 @@
 ||test-share.glorify-app.com^
 ||test-starify.appsonic.fr^
 ||test.actonservice.com^
-||test.admin.xmpush.xiaomi.com^
 ||test.asteride.co^
 ||test.bilt.page^
 ||test.customers.instacartemail.com^
@@ -40254,16 +40189,7 @@
 ||tivixv.nutribullet.com^
 ||tj-rdx2-lgtvsdp-com.aws-prd.net^
 ||tj.img4399.com^
-||tj1-new.scf.pt.xiaomi.com^
-||tj1.master.pt.xiaomi.com^
-||tj1.payment.pt.xiaomi.com^
-||tj1.scf.pt.xiaomi.com^
-||tj1.staging.ins.pt.xiaomi.com^
-||tj1.staging.mifi.pt.xiaomi.com^
-||tj1.staging.nfcpay.xiaomi.com^
-||tj1.staging.pay.xiaomi.com^
 ||tj1.stagingouter.pay.xiaomi.com^
-||tj1.test.pay.xiaomi.com^
 ||tjbhng.hemington.com.tr^
 ||tjitde.dodo.it^
 ||tjk-njk.com^
@@ -44583,7 +44509,6 @@
 ||vhpabx.herffjones.com^
 ||vhrbxb.vidaxl.nl^
 ||vhs.wwstat.com^
-||vhs.wwstat.com.ctdns.cn^
 ||vhs.wwstat.com.eo.dnse0.com^
 ||vhs.wwstat.com.eo.unicomcdn.com.cn^
 ||vi.adviso.ca^
