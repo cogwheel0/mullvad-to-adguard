@@ -1,6 +1,6 @@
 # AdGuard Home Lists (Adblock-style only)
 
-Source: mullvad/dns-blocklists/output/doh.
+Source: mullvad/dns-blocklists/output/relay.
 Categories equal upstream filenames (minus doh_/relay_ and extension).
 
 ## Outputs
