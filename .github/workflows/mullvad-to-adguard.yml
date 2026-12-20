@@ -94,9 +94,12 @@ jobs:
             cat="$(category_from_filename "$f")"
             mkdir -p "tmp_out/$cat"
             normalize_stream < "$f" |
-              awk '{
+              awk -v cat="$cat" '{
                 d=tolower($0); gsub(/^\.|\.$/, "", d);
                 if (d ~ /\.rpz\.ip$/) next   # RPZ IP-trigger records, not domains
+                # whole-TLD blocks (xxx, porn, sex, adult). Only trusted in the adult
+                # list: other lists contain malformed single labels like "pt".
+                if (cat == "adult" && d ~ /^[a-z]+$/) { print d; next }
                 if (d ~ /^[a-z0-9][a-z0-9.-]*\.([a-z]{2,}|xn--[a-z0-9-]+)$/ || d ~ /^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$/) print d
               }' >> "tmp_out/$cat/domains.raw"
             echo "Bucketed $(basename "$f") -> $cat"
