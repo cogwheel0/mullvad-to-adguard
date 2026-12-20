@@ -15,7 +15,7 @@ jobs:
     env:
       SRC_OWNER: mullvad
       SRC_REPO: dns-blocklists
-      SRC_DIR: output/doh          # change to output/relay to use relay builds
+      SRC_DIR: output/relay        # output/doh was removed upstream on 2026-12-15
       OUT_ROOT: adguard
       GH_API: https://api.github.com/repos
 
