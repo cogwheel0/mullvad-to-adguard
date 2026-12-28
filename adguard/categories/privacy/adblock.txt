@@ -5259,6 +5259,7 @@
 ||albanychicago.advancedtech.com^
 ||album-cn01a.ocloud.heytapmobi.com^
 ||album-sg01a.ocloud.heytapmobi.com^
+||alchemyjewels.com^
 ||ald.aldautomotive.be^
 ||alereinc.actonservice.com^
 ||aleroninc.actonservice.com^
@@ -5531,6 +5532,7 @@
 ||analytics-ttp2.us.tiktok.com^
 ||analytics-ttp2.us.tiktok.com.edgesuite.net^
 ||analytics-useast2a.tiktok.com^
+||analytics-v2.eip.telegraph.co.uk^
 ||analytics-v6.tiktok.com^
 ||analytics-v6.tiktok.com.edgesuite.net^
 ||analytics-v6.tiktok.com.ttdns2.com^
@@ -6269,6 +6271,7 @@
 ||ape-tagit.timeinc.net^
 ||apeagle.io^
 ||apenterprise.io^
+||apeorganics.com^
 ||aperio.leicabiosystems.com^
 ||apfbrk.butorline.hu^
 ||apharponloun.com^
@@ -8183,6 +8186,7 @@
 ||bersondeanstevens.actonservice.com^
 ||bestboundary.com^
 ||bestbuy.actonservice.com^
+||bestcaradvice.com^
 ||bestclimbers.net^
 ||bestcoffeemachine.net^
 ||bestill.help.no^
@@ -8266,6 +8270,7 @@
 ||bigfishapparel.com^
 ||biggerbling.com^
 ||bighornbasin.net^
+||bigpawdesigns.com^
 ||bigpicframing.com^
 ||bigwetbrush.com^
 ||bigworldfashion.com^
@@ -8755,6 +8760,7 @@
 ||brownboxgroup.com^
 ||browndogmanor.com^
 ||brownmouse.net^
+||browsecasts.com^
 ||browser-api-au.heytapmobile.com^
 ||browser-api-br.heytapmobile.com^
 ||browser-api-fr.heytapmobile.com^
@@ -10878,6 +10884,7 @@
 ||crvayw.kagunosato.com^
 ||crwdcntrl.net^
 ||cryo.socialblade.com^
+||cryptcal.com^
 ||crypticgenius.com^
 ||crypto-dsf-fr.allawnos.com^
 ||crypto-dsf-in.allawnos.com^
@@ -11003,6 +11010,7 @@
 ||culturedfeather.com^
 ||cumbersomecarpenter.com^
 ||cupid.ptqy.gitv.tv^
+||cuppadoodle.com^
 ||cups.republicoftea.com^
 ||curated.fieldtest.cc^
 ||curatedtea.com^
@@ -11379,6 +11387,7 @@
 ||dapperdiscussion.com^
 ||darkartsyoga.com^
 ||darklinear.net^
+||darkmeteor.com^
 ||darngavel.com^
 ||dart.onjoyri.de^
 ||dash.getsitecontrol.com^
@@ -12156,6 +12165,7 @@
 ||deleteme.intuit.com^
 ||delicatecascade.com^
 ||deliciousducks.com^
+||deliciousrev.com^
 ||delikoko.openapp.link^
 ||delivery.email-pepipost.branch.rocks^
 ||delivery.lululemon.com^
@@ -12193,6 +12203,7 @@
 ||desuscripcion.phg.palladiumhotelgroup.com^
 ||detailedgovernment.com^
 ||detailedkitten.com^
+||detailmgr.com^
 ||details.pella.com^
 ||detectdinner.com^
 ||detectdiscovery.com^
@@ -12874,6 +12885,7 @@
 ||dragate.dc.oppomobile.com^
 ||dragcal.com^
 ||dragonbats.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||drainpaste.com^
 ||dramajib.com^
@@ -38246,6 +38258,7 @@
 ||stats.multiply.cloud^
 ||stats.musicuniverse.education^
 ||stats.myherocard.com^
+||stats.myibtimes.com^
 ||stats.napaconnect.ca^
 ||stats.navedislam.com^
 ||stats.nddmed.com^
